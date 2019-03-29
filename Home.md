@@ -3,4 +3,5 @@
 * Registro de usuario
 * Medicos
 * Pacientes
-* Genera reportes
+* Genera reportes en pdf
+* Gestiona estadisticas
