@@ -1,6 +1,6 @@
-Sistema de gestión citologia
+*Sistema de gestión citologia multiplataforma*
 
-Registro de usuario
-Medicos
-Pacientes
-Genera reportes
+* Registro de usuario
+* Medicos
+* Pacientes
+* Genera reportes
