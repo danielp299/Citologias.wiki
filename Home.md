@@ -4,4 +4,5 @@
 * Medicos
 * Pacientes
 * Genera reportes en pdf
-* Gestiona estadisticas
+* Gestiona estadísticas
+* Exporta importa y sincroniza datos entre equipos
