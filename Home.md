@@ -11,3 +11,5 @@
 
 * Usuario: *admin*
 * Contraseña: *root*
+
+*Debe registrar al menos un médico antes comenzar a registrar citologias*
