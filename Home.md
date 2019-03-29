@@ -10,4 +10,4 @@
 *Acceso a la aplicación por primera vez*
 
 * Usuario: *admin*
-* Contraseña: *Root*
+* Contraseña: *root*
